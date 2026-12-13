@@ -1,10 +1,10 @@
 {
   "version": "0.1.1",
   "tag": "v0.1.1",
-  "publishedAt": "2026-12-13T03:11:41.3557661Z",
-  "changelog": "Directional focus sheen, spring motion and selection feedback for the All Games library, Games ribbon and Media rails.",
+  "publishedAt": "2026-12-13T03:21:56.6852745Z",
+  "changelog": "Startup stability, All Games navigation, directional focus effects, and automatic updates with CDN fallback and verified restart.",
   "archiveUrl": "https://github.com/Kevin06055/Nika-Releases/releases/download/v0.1.1/NikaOS_GamingEdition_v0.1.1_ota.zip",
-  "sha256": "4ba13281f1ed3abd3055ed7058a898789a07222816acfc103120bedfbea30f1c",
-  "sizeBytes": 126516324,
+  "sha256": "b9d24a72dbe727f19a86816dd1f611095bae29f7cfa9c1052026d84c99f0e6d8",
+  "sizeBytes": 126516577,
   "setupUrl": "https://github.com/Kevin06055/Nika-Releases/releases/download/v0.1.1/setup.exe"
 }
