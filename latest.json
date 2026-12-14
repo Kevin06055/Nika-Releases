@@ -1,10 +1,10 @@
 {
-  "version": "0.1.1",
-  "tag": "v0.1.1",
-  "publishedAt": "2026-12-13T03:21:56.6852745Z",
-  "changelog": "Startup stability, All Games navigation, directional focus effects, and automatic updates with CDN fallback and verified restart.",
-  "archiveUrl": "https://github.com/Kevin06055/Nika-Releases/releases/download/v0.1.1/NikaOS_GamingEdition_v0.1.1_ota.zip",
-  "sha256": "b9d24a72dbe727f19a86816dd1f611095bae29f7cfa9c1052026d84c99f0e6d8",
-  "sizeBytes": 126516577,
-  "setupUrl": "https://github.com/Kevin06055/Nika-Releases/releases/download/v0.1.1/setup.exe"
+  "version": "0.1.2",
+  "tag": "v0.1.2-alpha",
+  "publishedAt": "2026-12-14T15:53:12.5632783Z",
+  "changelog": "Connected account linking, improved game details, focus and library transitions, and the cinematic pause menu.",
+  "archiveUrl": "https://github.com/Kevin06055/Nika-Releases/releases/download/v0.1.2-alpha/NikaOS_GamingEdition_v0.1.2-alpha_ota.zip",
+  "sha256": "9366183fb2b4891fd9dabe827d0c8a476bd148d993523bb1ecb882788f065ead",
+  "sizeBytes": 128772642,
+  "setupUrl": "https://github.com/Kevin06055/Nika-Releases/releases/download/v0.1.2-alpha/setup.exe"
 }
